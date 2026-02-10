@@ -29,6 +29,7 @@ import {
   createFilterWrapper,
   createGlobalState,
   createInjectionState,
+  createRef,
   createReusableTemplate,
   createSharedComposable,
   createSingletonPromise,
@@ -280,9 +281,9 @@ import {
   watchTriggerable,
   watchWithFilter,
   whenever
-} from "./chunk-GD2PZ323.js";
-import "./chunk-LW4I4DCF.js";
-import "./chunk-ZR7N7HH5.js";
+} from "./chunk-F6AJZE32.js";
+import "./chunk-CSR5VXA5.js";
+import "./chunk-FDBJFBLO.js";
 export {
   DefaultMagicKeysAliasMap,
   StorageSerializers,
@@ -318,6 +319,7 @@ export {
   createGlobalState,
   createInjectionState,
   reactify as createReactiveFn,
+  createRef,
   createReusableTemplate,
   createSharedComposable,
   createSingletonPromise,

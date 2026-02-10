@@ -1,6 +1,6 @@
 # 🏠 进服须知
 
-> _最后更新: 2025 年 7 月 18 日_
+> _最后更新: 2026 年 2 月 10 日_
 
 ## 📌 基本信息
 
@@ -16,6 +16,10 @@
       <tr>
         <td><i class="icon-server"></i> <strong>游戏地址</strong></td>
         <td><code class="badge badge-green">mc.miaotown.cc</code></td>
+      </tr>
+            <tr>
+        <td><i class="icon-server"></i> <strong>当前运行版本</strong></td>
+        <td><code class="badge badge-green">1.21.5</code></td>
       </tr>
       <tr>
         <td><i class="icon-chat"></i> <strong>官方QQ群</strong></td>
@@ -70,6 +74,6 @@
 
 ::: info 地图更新规则
 
-- 在更新新版本时，会保留生存世界和玩家数据，过旧的资源世界、下界和末地地图将会删除进行更新。
+- 在更新新版本时，会保留生存世界和玩家数据，过旧的资源世界。
 - 服务器会保留两个末地世界，一个末地世界每月1号晚8点刷新，另外一个末地永久不删除。
   :::

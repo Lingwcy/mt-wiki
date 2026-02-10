@@ -1,9 +1,28 @@
 import { defineConfig } from 'vitepress'
 
+import fs from 'node:fs'
+import { fileURLToPath } from 'node:url'
+
 import { devDependencies } from '../../package.json'
 import markdownItTaskCheckbox from 'markdown-it-task-checkbox'
 import { groupIconMdPlugin, groupIconVitePlugin, localIconLoader } from 'vitepress-plugin-group-icons'
 import { MermaidMarkdown, MermaidPlugin } from 'vitepress-plugin-mermaid';
+
+const chatItems = (() => {
+  try {
+    const chatDir = fileURLToPath(new URL('../pages/chat', import.meta.url))
+    return fs
+      .readdirSync(chatDir)
+      .filter((name) => name.endsWith('.md'))
+      .sort()
+      .map((name) => ({
+        text: name.replace(/\.md$/, ''),
+        link: `/pages/chat/${name}`,
+      }))
+  } catch {
+    return []
+  }
+})()
 
 export default (defineConfig({
   lang: 'zh-CN',
@@ -153,6 +172,7 @@ export default (defineConfig({
           { text: '常见问题解答', link: 'pages/common-question' },
           { text: '运营团队', link: 'pages/team.md' },
           { text: '加入我们', link: 'pages/recruitment.md' },
+          { text: '玩家建议解答', link: 'pages/game/qa.md' },
         ],
       },
       {
@@ -172,17 +192,7 @@ export default (defineConfig({
       {
         text: '游戏聊天记录',
         collapsed: false,
-        items: [
-          { text: '2025年8月28日', link: '/pages/chat/chat2025-8-28.md' },
-          { text: '2025年8月29日', link: '/pages/chat/chat2025-8-29.md' },
-          { text: '2025年8月30日', link: '/pages/chat/chat2025-8-30.md' },
-          { text: '2025年8月31日', link: '/pages/chat/chat2025-8-31.md' },
-          { text: '2025年9月1日', link: '/pages/chat/2025-9-1.md' },
-          { text: '2025年9月2日', link: '/pages/chat/2025-9-2.md' },
-          { text: '2025年9月3日', link: '/pages/chat/2025-9-3.md' },
-          { text: '2025年9月4日', link: '/pages/chat/2025-9-4.md' },
-          { text: '2025年9月5日', link: '/pages/chat/2025-9-5.md' },
-        ],
+        items: chatItems,
       }
 
     ],

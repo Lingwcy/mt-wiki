@@ -5,9 +5,9 @@ title: 喵镇纯净
 titleTemplate: Minecraft服务器
 
 hero:
-  name: 'MiaoTown-VI'
+  name: 'MiaoTown'
   text: '喵镇纯净'
-  tagline: '精进 Minecraft 服务器（2017 - 2025）'
+  tagline: '精进 Minecraft 服务器（2017 - 2026）'
 
   actions:
     - theme: brand
@@ -21,7 +21,7 @@ features:
   - title: 原版生存
     details: 始终保持与 Minecraft 官方版本同步，第一时间更新，体验最新内容与玩法。
   - title: 附加玩法
-    details: 为避免原版内容消耗过快，我们引入了粘液科技、魔法等附加玩法，冒险之旅永不枯燥。
+    details: 粘液科技、扩展套件、自制旗帜、自定义生物...
   - title: 老牌原创服
     details: 自 2017 年开服以来，我们用心经营，一草一木皆成风景，造独一无二的 Minecraft 家园。
 ---
