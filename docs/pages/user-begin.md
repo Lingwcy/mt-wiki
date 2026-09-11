@@ -1,6 +1,6 @@
 # 🏠 进服须知
 
-> _最后更新: 2026 年 2 月 10 日_
+> _最后更新: 2026 年 9 月 11 日_
 
 ## 📌 基本信息
 
@@ -17,9 +17,9 @@
         <td><i class="icon-server"></i> <strong>游戏地址</strong></td>
         <td><code class="badge badge-green">mc.miaotown.cc</code></td>
       </tr>
-            <tr>
+      <tr>
         <td><i class="icon-server"></i> <strong>当前运行版本</strong></td>
-        <td><code class="badge badge-green">1.21.5</code></td>
+        <td><code class="badge badge-green">26.2</code></td>
       </tr>
       <tr>
         <td><i class="icon-chat"></i> <strong>官方QQ群</strong></td>
@@ -32,6 +32,14 @@
     </tbody>
   </table>
 </div>
+
+::: info 版本提示
+
+当前服务端运行 **Minecraft 26.2 / Paper 26.2-121**，建议优先使用 26.2 客户端加入。服务器已安装 ViaVersion 和 ViaBackwards，可尝试其他客户端版本，但不保证所有版本都能正常连接。
+
+详细插件清单和兼容性状态请参阅[服务器信息](/pages/server-info.md)。
+
+:::
 
 ## 🎮 特色目标
 
