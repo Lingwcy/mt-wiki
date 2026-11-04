@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>喵镇聊天审核</title>
+<style>
+:root{color-scheme:light;--ink:#192538;--muted:#68758a;--blue:#315ec9;--line:#dfe5ed;--bg:#f4f6fa;--panel:#fff;--green:#167657;--red:#a44444}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.5}
+.top{background:#fff;border-bottom:1px solid var(--line);padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;z-index:2}.brand{display:flex;align-items:center;gap:12px}.mark{width:39px;height:39px;display:grid;place-items:center;border-radius:12px;background:#eaf0ff;color:var(--blue);font-weight:800;font-size:20px}.title{font-size:17px;font-weight:750}.subtitle{color:var(--muted);font-size:12px}.top-actions{display:flex;align-items:center;gap:12px}.save-state{color:var(--muted);font-size:12px}
+button,.button{border:1px solid #d8e0eb;background:#fff;color:var(--ink);border-radius:8px;padding:8px 12px;white-space:nowrap}.primary{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:650}.primary:hover{background:#264da9}button:hover:not(:disabled){filter:brightness(.97)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #9cb7ff;outline-offset:1px}
+.wrap{max-width:1520px;margin:0 auto;padding:20px 24px 36px}.summary{display:flex;gap:20px;align-items:center;background:#eef3ff;border:1px solid #dce6ff;padding:13px 16px;border-radius:10px;color:#314c84;margin-bottom:18px}.summary strong{font-size:16px}.summary .push{margin-left:auto;color:#65799b;font-size:12px}
+.layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:18px}.side,.main{background:#fff;border:1px solid var(--line);border-radius:12px;min-width:0}.side{align-self:start;position:sticky;top:96px;max-height:calc(100vh - 118px);display:flex;flex-direction:column}.side-head{padding:16px 16px 11px;border-bottom:1px solid #edf0f4}.side-head h2{font-size:14px;margin:0 0 3px}.side-head p{font-size:12px;color:var(--muted);margin:0}.doc-list{overflow:auto;padding:8px}.group-title{font-size:11px;letter-spacing:.06em;color:#8793a4;font-weight:700;padding:11px 9px 5px}.doc{display:flex;width:100%;border:0;text-align:left;justify-content:space-between;align-items:center;padding:9px 10px;background:transparent;border-radius:7px}.doc.active{background:#edf3ff;color:#214fb5;font-weight:700}.doc small{color:#7e8ca0;font-size:11px;font-weight:500}.doc.active small{color:#5e7dc4}
+.main{padding:20px 22px}.main-head{display:flex;align-items:start;justify-content:space-between;gap:12px;margin-bottom:16px}.main-head h1{margin:0;font-size:20px;letter-spacing:-.02em}.main-head p{margin:3px 0 0;color:var(--muted);font-size:12px}.pill{display:inline-flex;border-radius:99px;background:#eff2f7;color:#5c6a7c;font-size:11px;padding:3px 8px;white-space:nowrap}.pill.keep{background:#e6f6ee;color:#14704e}.pill.block{background:#fceeed;color:#9a3f3e}.pill.pending{background:#fff4df;color:#91620a}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px;background:#f7f9fc;border-radius:9px;margin-bottom:14px}.filters input,.filters select{border:1px solid #d9e1ec;border-radius:7px;background:white;color:var(--ink);padding:8px 10px}.filters input{flex:1;min-width:160px}.filters select{min-width:125px}.toolbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:0 1px 12px;border-bottom:1px solid #edf0f4}.toolbar .count{color:var(--muted);font-size:12px}.batch{display:flex;gap:7px;flex-wrap:wrap}.batch button{font-size:12px;padding:6px 9px}
+.notice{background:#fff9ec;border:1px solid #f4e6c6;border-radius:8px;color:#805e21;font-size:12px;padding:10px 12px;margin:0 0 16px}.records{display:grid;gap:0}.record{padding:14px 0;border-bottom:1px solid #edf0f4}.record-top{display:flex;gap:8px;align-items:center;margin-bottom:8px;flex-wrap:wrap}.record-id{font-size:11px;color:#8995a5}.reason{font-size:11px;color:#66768c}.record-text{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.65;color:#273449}.row-actions{display:flex;gap:7px;margin-top:10px}.row-actions button{font-size:12px;padding:5px 10px}.row-actions .selected-keep{color:var(--green);border-color:#91ceb5;background:#ebf8f1}.row-actions .selected-block{color:var(--red);border-color:#e0abab;background:#fdf0ef}
+.pagination{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;color:var(--muted);font-size:12px}.pagination>div{display:flex;gap:6px;align-items:center}.empty{padding:48px 12px;text-align:center;color:var(--muted)}.alert{margin-top:12px;padding:10px 12px;border-radius:8px;background:#fdf0ef;color:#963c39;display:none}.alert.show{display:block}.hidden{display:none}
+@media(max-width:800px){.top{padding:12px 16px;position:static}.top-actions{gap:7px}.save-state{display:none}.wrap{padding:14px}.layout{grid-template-columns:1fr}.side{position:static;max-height:240px}.doc-list{display:flex;flex-wrap:wrap;gap:3px}.group-title{width:100%}.doc{width:auto;gap:10px}.main{padding:16px}.summary{gap:10px;flex-wrap:wrap}.summary .push{width:100%;margin-left:0}.main-head{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="brand"><div class="mark">喵</div><div><div class="title">聊天记录审核</div><div class="subtitle">本机审核工作台</div></div></div>
+ <div class="top-actions"><span id="saveState" class="save-state">正在加载</span><button id="submitReview" class="primary">提交审核</button></div>
+</header>
+<div class="wrap">
+ <div class="summary"><span>审核进度</span><strong id="progress">—</strong><span id="progressDetail"></span><span class="push">记录仅在本机读取与保存</span></div>
+ <div class="layout">
+  <aside class="side"><div class="side-head"><h2>审核文件</h2><p>按日期与来源选择</p></div><div id="docList" class="doc-list"></div></aside>
+  <main class="main">
+   <div class="main-head"><div><h1 id="docTitle">选择一个日期</h1><p id="docSubtitle">从左侧选择文件，开始审核。</p></div><span id="docBadge" class="pill hidden"></span></div>
+   <p class="notice">“保留”表示建议之后加入 Wiki；“屏蔽”表示继续排除。审核提交只生成本地结果，不会自动修改 Wiki。</p>
+   <div class="filters"><input id="search" type="search" placeholder="搜索账号或聊天内容" aria-label="搜索账号或聊天内容"><select id="statusFilter" aria-label="筛选状态"><option value="all">全部状态</option><option value="pending" selected>待审核</option><option value="keep">建议保留</option><option value="block">继续屏蔽</option></select><button id="searchButton">搜索</button></div>
+   <div class="toolbar"><span id="count" class="count">—</span><div class="batch"><button id="pageKeep">本页全部保留</button><button id="pageBlock">本页全部屏蔽</button><button id="allKeep">筛选结果全部保留</button><button id="allBlock">筛选结果全部屏蔽</button></div></div>
+   <div id="error" class="alert" role="alert"></div>
+   <div id="records" class="records" aria-live="polite"><div class="empty">正在加载记录…</div></div>
+   <div class="pagination"><span id="pageLabel">—</span><div><button id="prev">上一页</button><button id="next">下一页</button></div></div>
+  </main>
+ </div>
+</div>
+<script>
+'use strict';
+const token=decodeURIComponent(location.pathname.slice(1));
+const $=id=>document.getElementById(id);
+const state={index:null,doc:'',page:1,size:30,total:0,items:[],q:'',status:'pending',busy:false};
+const labels={pending:'待审核',keep:'建议保留',block:'继续屏蔽'};
+async function api(path,options={}) {
+ const headers={'X-Review-Token':token,...(options.headers||{})};
+ const res=await fetch(path,{...options,headers,cache:'no-store'});
+ let data;try{data=await res.json()}catch{throw new Error('服务返回了无法读取的数据')}
+ if(!res.ok)throw new Error(data.error||'请求失败');
+ return data;
+}
+function error(message){$('error').textContent=message||'';$('error').classList.toggle('show',Boolean(message))}
+function sum(key){return state.index.docs.reduce((n,d)=>n+Number(d[key]||0),0)}
+function renderIndex(){
+ const docs=state.index.docs;
+ const total=sum('total'),pending=sum('pending'),done=total-pending;
+ $('progress').textContent=done.toLocaleString()+' / '+total.toLocaleString();
+ $('progressDetail').textContent='待审核 '+pending.toLocaleString()+' · 建议保留 '+sum('kept').toLocaleString()+' · 继续屏蔽 '+sum('blocked').toLocaleString();
+ $('saveState').textContent=state.index.submitted?'已提交审核结果':state.index.has_snapshot?'进度已保存 · 提交结果需更新':'进度自动保存';
+ const list=$('docList');list.replaceChildren();
+ for(const group of ['待审核','格式未识别']){
+  const groupDocs=docs.filter(d=>d.doc.startsWith(group+'/'));if(!groupDocs.length)continue;
+  const head=document.createElement('div');head.className='group-title';head.textContent=group;list.append(head);
+  for(const doc of groupDocs){
+   const b=document.createElement('button');b.className='doc'+(doc.doc===state.doc?' active':'');
+   const name=document.createElement('span');name.textContent=doc.doc.split('/')[1].replace('.txt','');
+   const count=document.createElement('small');count.textContent=doc.pending?'待审 '+Number(doc.pending).toLocaleString():'已审核';
+   b.append(name,count);b.addEventListener('click',()=>choose(doc.doc));list.append(b);
+  }
+ }
+}
+function renderRecords(){
+ const recordBox=$('records');recordBox.replaceChildren();
+ $('count').textContent='匹配 '+state.total.toLocaleString()+' 条 · 批量操作仅作用于当前筛选条件';
+ $('pageLabel').textContent='第 '+state.page+' / '+Math.max(1,Math.ceil(state.total/state.size))+' 页';
+ $('prev').disabled=state.page<=1||state.busy;$('next').disabled=state.page*state.size>=state.total||state.busy;
+ for(const id of ['pageKeep','pageBlock'])$(id).disabled=!state.items.length||state.busy;
+ for(const id of ['allKeep','allBlock'])$(id).disabled=!state.total||state.busy;
+ if(!state.items.length){const e=document.createElement('div');e.className='empty';e.textContent='当前筛选条件下没有记录。';recordBox.append(e);return}
+ for(const item of state.items){
+  const row=document.createElement('article');row.className='record';
+  const top=document.createElement('div');top.className='record-top';
+  const badge=document.createElement('span');badge.className='pill '+item.decision;badge.textContent=labels[item.decision];
+  const reason=document.createElement('span');reason.className='reason';reason.textContent=item.reason;
+  const num=document.createElement('span');num.className='record-id';num.textContent='第 '+item.line+' 行';
+  top.append(badge,reason,num);
+  const text=document.createElement('div');text.className='record-text';text.textContent=item.content;
+  const actions=document.createElement('div');actions.className='row-actions';
+  for(const [choice,label] of [['keep','建议保留'],['block','继续屏蔽'],['pending','待审核']]){
+   const b=document.createElement('button');b.textContent=label;b.disabled=state.busy;
+   if(item.decision===choice&&choice!=='pending')b.className='selected-'+choice;
+   if(item.decision===choice&&choice==='pending')b.disabled=true;
+   b.addEventListener('click',()=>decide({ids:[item.id],decision:choice}));actions.append(b);
+  }
+  row.append(top,text,actions);recordBox.append(row);
+ }
+}
+async function refreshIndex(){
+ state.index=await api('/api/index');renderIndex();
+}
+async function refreshRecords(){
+ const params=new URLSearchParams({doc:state.doc,status:state.status,q:state.q,page:String(state.page),size:String(state.size)});
+ const data=await api('/api/records?'+params);state.items=data.items;state.total=data.total;state.page=data.page;
+ const doc=state.index.docs.find(d=>d.doc===state.doc);
+ $('docTitle').textContent=state.doc.split('/')[1].replace('.txt','');
+ $('docSubtitle').textContent=state.doc.startsWith('格式未识别/')?'格式未识别的日志，可能与其他文件重复。':'因集中刷屏或敏感信息被隔离的记录。';
+ $('docBadge').textContent=doc?('待审核 '+Number(doc.pending).toLocaleString()+' / '+Number(doc.total).toLocaleString()):'';
+ $('docBadge').classList.remove('hidden');renderRecords();
+}
+async function choose(doc){
+ state.doc=doc;state.page=1;state.q='';$('search').value='';error('');
+ try{renderIndex();await refreshRecords()}catch(e){error(e.message)}
+}
+async function decide(body){
+ if(state.busy)return;
+ state.busy=true;$('saveState').textContent='正在保存…';error('');renderRecords();
+ try{
+  await api('/api/decision',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  await refreshIndex();await refreshRecords();
+ }catch(e){error(e.message)}
+ finally{state.busy=false;renderRecords()}
+}
+async function filteredBatch(choice){
+ if(!state.total)return;
+ const statusText={all:'全部状态',pending:'待审核',keep:'建议保留',block:'继续屏蔽'}[state.status];
+ const searchText=state.q?'，关键词「'+state.q+'」':'';
+ if(!confirm('将当前文件中符合筛选条件的 '+state.total.toLocaleString()+' 条记录全部标记为「'+labels[choice]+'」。\n范围：'+statusText+searchText+'。\n\n确定继续吗？'))return;
+ await decide({doc:state.doc,status:state.status,q:state.q,decision:choice});
+}
+async function pageBatch(choice){
+ if(!state.items.length)return;
+ if(!confirm('将本页 '+state.items.length+' 条记录标记为「'+labels[choice]+'」？'))return;
+ await decide({ids:state.items.map(x=>x.id),decision:choice});
+}
+$('pageKeep').onclick=()=>pageBatch('keep');$('pageBlock').onclick=()=>pageBatch('block');
+$('allKeep').onclick=()=>filteredBatch('keep');$('allBlock').onclick=()=>filteredBatch('block');
+$('prev').onclick=async()=>{if(state.page>1){state.page--;try{await refreshRecords()}catch(e){error(e.message)}}};
+$('next').onclick=async()=>{if(state.page*state.size<state.total){state.page++;try{await refreshRecords()}catch(e){error(e.message)}}};
+async function applySearch(){state.q=$('search').value.trim();state.page=1;try{await refreshRecords()}catch(e){error(e.message)}}
+$('searchButton').onclick=applySearch;
+$('search').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();applySearch()}});
+$('statusFilter').addEventListener('change',async e=>{state.status=e.target.value;state.page=1;try{await refreshRecords()}catch(err){error(err.message)}});
+$('submitReview').onclick=async()=>{
+ const pending=sum('pending'), kept=sum('kept'),blocked=sum('blocked');
+ let text='建议保留 '+kept.toLocaleString()+' 条，继续屏蔽 '+blocked.toLocaleString()+' 条。';
+ text+=pending?'\n仍有 '+pending.toLocaleString()+' 条未审核；提交后它们仍会标记为待审核。':'\n所有记录均已审核。';
+ text+='\n\n提交将生成本地审核结果，不会修改 Wiki。确定提交吗？';
+ if(!confirm(text))return;
+ try{
+  const result=await api('/api/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'});
+  await refreshIndex();
+  alert('审核结果已保存到本机。'+(result.summary.pending?'还有 '+result.summary.pending.toLocaleString()+' 条待审核。':'你可以告诉我继续处理。'));
+ }catch(e){error(e.message)}
+};
+(async()=>{
+ try{
+  await refreshIndex();
+  if(!state.index.docs.length){$('records').replaceChildren();error('没有找到审核记录');return}
+  const first=state.index.docs.find(d=>d.pending>0)||state.index.docs[0];await choose(first.doc);
+ }catch(e){error(e.message);$('records').replaceChildren()}
+})();
+</script>
+</body>
+</html>
