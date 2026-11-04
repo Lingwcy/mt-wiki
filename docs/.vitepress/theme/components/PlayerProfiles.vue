@@ -1,12 +1,14 @@
 <script setup>
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import profiles from '../../../data/player-profiles.json'
+import PlayerChatDialog from './PlayerChatDialog.vue'
 
 const PAGE_SIZE = 36
 const query = ref('')
 const visibleCount = ref(PAGE_SIZE)
 const loadMoreTarget = ref(null)
 const brokenAvatars = ref({})
+const selectedPlayer = ref(null)
 let observer
 
 const players = profiles.players.map((player, index) => ({ ...player, rank: index + 1 }))
@@ -66,7 +68,7 @@ onUnmounted(() => observer?.disconnect())
     </div>
 
     <div v-if="visible.length" class="player-grid">
-      <article v-for="player in visible" :key="player.name" class="player-card">
+      <button v-for="player in visible" :key="player.name" type="button" class="player-card" :aria-label="'查看 ' + player.name + ' 的聊天记录'" @click="selectedPlayer = player">
         <div class="avatar">
           <img v-if="!brokenAvatars[player.name]" :src="avatarUrl(player)" :alt="player.name + ' 的头像'" :title="avatarDescription(player)" loading="lazy" referrerpolicy="no-referrer" @error="brokenAvatars[player.name] = true">
           <svg v-else viewBox="0 0 64 64" role="img" :aria-label="player.name + ' 的默认头像'">
@@ -78,9 +80,10 @@ onUnmounted(() => observer?.disconnect())
           <span class="playtime">在线 {{ formatDuration(player.playtimeSeconds) }}</span>
         </div>
         <span class="rank">#{{ player.rank }}</span>
-      </article>
+      </button>
     </div>
-    <div v-else class="empty-state">
+    <PlayerChatDialog :player="selectedPlayer" @close="selectedPlayer = null" />
+    <div v-if="!visible.length" class="empty-state">
       没有找到这个玩家。<button type="button" @click="query = ''">查看全部</button>
     </div>
 
@@ -104,8 +107,8 @@ onUnmounted(() => observer?.disconnect())
 .search-box input{width:100%;min-width:0;background:transparent;border:0;outline:0;color:var(--vp-c-text-1);font:inherit;font-size:14px}
 .search-box input::placeholder{color:var(--vp-c-text-3)}
 .player-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.player-card{display:flex;align-items:center;gap:13px;min-width:0;padding:16px;background:var(--vp-c-bg-soft);border:1px solid var(--vp-c-divider);border-radius:10px;transition:border-color .2s ease,transform .2s ease}
-.player-card:hover{border-color:var(--vp-c-brand-1);transform:translateY(-2px)}
+.player-card{display:flex;align-items:center;gap:13px;min-width:0;padding:16px;background:var(--vp-c-bg-soft);border:1px solid var(--vp-c-divider);border-radius:10px;text-align:left;cursor:pointer;width:100%;transition:border-color .2s ease,transform .2s ease}
+.player-card:focus-visible{outline:2px solid var(--vp-c-brand-1);outline-offset:2px}.player-card:hover{border-color:var(--vp-c-brand-1);transform:translateY(-2px)}
 .avatar{width:56px;height:56px;flex:none;display:grid;place-items:center;background:var(--vp-c-bg);border-radius:8px;overflow:hidden}
 .avatar img,.avatar svg{width:48px;height:48px;image-rendering:pixelated;object-fit:contain}
 .player-info{flex:1;min-width:0}.player-name{display:flex;align-items:center;gap:7px;min-width:0}.player-name strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px;font-weight:650}

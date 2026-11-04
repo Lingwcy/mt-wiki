@@ -7,6 +7,10 @@ import { devDependencies } from '../../package.json'
 import markdownItTaskCheckbox from 'markdown-it-task-checkbox'
 import { groupIconMdPlugin, groupIconVitePlugin, localIconLoader } from 'vitepress-plugin-group-icons'
 import { MermaidMarkdown, MermaidPlugin } from 'vitepress-plugin-mermaid';
+import { generate as generatePlayerChat } from '../../scripts/generate-player-chat.mjs'
+
+// Chat indexes are derived only from the public daily archives.
+generatePlayerChat()
 
 const chatItems = (() => {
   try {

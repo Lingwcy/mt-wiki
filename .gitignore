@@ -4,3 +4,6 @@ dist
 node_modules 
 cache 
 dist 
+
+# Generated from the public chat archives at build time
+/docs/public/player-chat/
