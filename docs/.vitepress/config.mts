@@ -141,6 +141,7 @@ export default (defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '快速开始', link: '/pages/user-begin.md' },
+      { text: '玩家人物志', link: '/pages/players' },
     ],
 
     //侧边栏
@@ -160,6 +161,7 @@ export default (defineConfig({
         text: '游戏内容',
         collapsed: false,
         items: [
+          { text: '玩家人物志', link: '/pages/players' },
           { text: '常用指令', link: '/pages/game/command.md' },
           { text: '语音聊天', link: '/pages/game/voicechat.md' },
           { text: '世界设定', link: '/pages/game/about-world.md' },

@@ -16,6 +16,9 @@ hero:
     - theme: alt
       text: 鸣谢
       link: /pages/thanks.md
+    - theme: alt
+      text: 玩家人物志
+      link: /pages/players
 
 features:
   - title: 原版生存

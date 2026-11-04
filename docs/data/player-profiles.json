@@ -1,0 +1,2925 @@
+{
+  "updatedAt": "2026-11-04T17:53:16+08:00",
+  "minHours": 1,
+  "players": [
+    {
+      "name": "lilian0100",
+      "level": 1457,
+      "playtimeSeconds": 5247661,
+      "avatarKey": "lilian0100",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Rollingsky",
+      "level": 1432,
+      "playtimeSeconds": 5156791,
+      "avatarKey": "27b272b90d648b1a9867049721a61dfc6283da2e05975b1a2549211410281c8c",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "AWL_MC",
+      "level": 1230,
+      "playtimeSeconds": 4429736,
+      "avatarKey": "AWL_MC",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Hillary17",
+      "level": 1227,
+      "playtimeSeconds": 4417853,
+      "avatarKey": "Hillary17",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "crass",
+      "level": 994,
+      "playtimeSeconds": 3579804,
+      "avatarKey": "crass",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "123ge123",
+      "level": 990,
+      "playtimeSeconds": 3565130,
+      "avatarKey": "123ge123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zzzz",
+      "level": 731,
+      "playtimeSeconds": 2632640,
+      "avatarKey": "zzzz",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zdj",
+      "level": 671,
+      "playtimeSeconds": 2415835,
+      "avatarKey": "zdj",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "123ge123ge123",
+      "level": 518,
+      "playtimeSeconds": 1867299,
+      "avatarKey": "123ge123ge123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "lixiaoming",
+      "level": 508,
+      "playtimeSeconds": 1831979,
+      "avatarKey": "lixiaoming",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Ou_Takahiro",
+      "level": 481,
+      "playtimeSeconds": 1732871,
+      "avatarKey": "4a6f5d41c7b2ca5b1d1290065f53849f0fc7ab8f5efbe7c2fb814096fd2421d1",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "zhen_wo",
+      "level": 472,
+      "playtimeSeconds": 1702626,
+      "avatarKey": "zhen_wo",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "ZZZ",
+      "level": 451,
+      "playtimeSeconds": 1624897,
+      "avatarKey": "ZZZ",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zli_96",
+      "level": 451,
+      "playtimeSeconds": 1624386,
+      "avatarKey": "zli_96",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Boddy1314520",
+      "level": 446,
+      "playtimeSeconds": 1607448,
+      "avatarKey": "Boddy1314520",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "LingYuXu",
+      "level": 438,
+      "playtimeSeconds": 1577805,
+      "avatarKey": "b33fcb221590fa711886bcba6249c75628eca9973b8b1d00b36db27cb8644b22",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "ZHX",
+      "level": 416,
+      "playtimeSeconds": 1498550,
+      "avatarKey": "ZHX",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "STAYlIiuxinchen",
+      "level": 410,
+      "playtimeSeconds": 1476564,
+      "avatarKey": "STAYlIiuxinchen",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "L_Y",
+      "level": 409,
+      "playtimeSeconds": 1473519,
+      "avatarKey": "L_Y",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "iskj",
+      "level": 348,
+      "playtimeSeconds": 1253843,
+      "avatarKey": "iskj",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "wrzx",
+      "level": 346,
+      "playtimeSeconds": 1245981,
+      "avatarKey": "wrzx",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "888",
+      "level": 343,
+      "playtimeSeconds": 1236681,
+      "avatarKey": "888",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "claw_claw",
+      "level": 302,
+      "playtimeSeconds": 1087660,
+      "avatarKey": "6a423411bcafb4a56c01eb3f794deb7ac45a8aa63f7fedbeadaeb094771ea29c",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "lzx",
+      "level": 301,
+      "playtimeSeconds": 1085239,
+      "avatarKey": "lzx",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Lomitia",
+      "level": 276,
+      "playtimeSeconds": 994532,
+      "avatarKey": "d8af09f234709809b47d32fe2ba09e219d3d69e86ba15d4775976e189a206cbf",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "zhang123",
+      "level": 265,
+      "playtimeSeconds": 955797,
+      "avatarKey": "zhang123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Evbo_werwer",
+      "level": 245,
+      "playtimeSeconds": 882102,
+      "avatarKey": "Evbo_werwer",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Slayer_sensei",
+      "level": 242,
+      "playtimeSeconds": 871874,
+      "avatarKey": "Slayer_sensei",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Cyang",
+      "level": 241,
+      "playtimeSeconds": 870572,
+      "avatarKey": "Cyang",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Fastiks",
+      "level": 237,
+      "playtimeSeconds": 854843,
+      "avatarKey": "6ac6ca262d67bcfb3dbc924ba8215a18195497c780058a5749de674217721892",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "GreamCpr",
+      "level": 226,
+      "playtimeSeconds": 814030,
+      "avatarKey": "GreamCpr",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "baixiao_fly",
+      "level": 199,
+      "playtimeSeconds": 718574,
+      "avatarKey": "f921c6bb62435cad5ba47e33b26845c8c6bc40b64a58bd844601b4cacee7996f",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "catcatahah",
+      "level": 186,
+      "playtimeSeconds": 671045,
+      "avatarKey": "catcatahah",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "lanfens",
+      "level": 183,
+      "playtimeSeconds": 661147,
+      "avatarKey": "lanfens",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zdj_mc",
+      "level": 182,
+      "playtimeSeconds": 657661,
+      "avatarKey": "zdj_mc",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "a1l1e1x",
+      "level": 176,
+      "playtimeSeconds": 635569,
+      "avatarKey": "a1l1e1x",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "AHan2",
+      "level": 173,
+      "playtimeSeconds": 626139,
+      "avatarKey": "AHan2",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "top1397270",
+      "level": 173,
+      "playtimeSeconds": 625016,
+      "avatarKey": "top1397270",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "lhr_tp6vx1n",
+      "level": 171,
+      "playtimeSeconds": 617157,
+      "avatarKey": "lhr_tp6vx1n",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "QAQA",
+      "level": 166,
+      "playtimeSeconds": 598011,
+      "avatarKey": "QAQA",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "sbfor",
+      "level": 161,
+      "playtimeSeconds": 581384,
+      "avatarKey": "sbfor",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "chen123",
+      "level": 158,
+      "playtimeSeconds": 572303,
+      "avatarKey": "chen123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Heimao2009",
+      "level": 158,
+      "playtimeSeconds": 570470,
+      "avatarKey": "31f477eb1a7beee631c2ca64d06f8f68fa93a3386d04452ab27f43acdf1b60cb",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "Carlos",
+      "level": 155,
+      "playtimeSeconds": 558051,
+      "avatarKey": "Carlos",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "xiaobailli",
+      "level": 154,
+      "playtimeSeconds": 556720,
+      "avatarKey": "xiaobailli",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Eden2024",
+      "level": 151,
+      "playtimeSeconds": 545472,
+      "avatarKey": "Eden2024",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "GWU",
+      "level": 144,
+      "playtimeSeconds": 520088,
+      "avatarKey": "9b40a1ee558dc716f4a37d57e5822ee6e9d031df747a3a180f26219f721f5edc",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "lhr_tp6vxln",
+      "level": 144,
+      "playtimeSeconds": 519334,
+      "avatarKey": "lhr_tp6vxln",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "plabulom",
+      "level": 144,
+      "playtimeSeconds": 519216,
+      "avatarKey": "plabulom",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Z_S_",
+      "level": 143,
+      "playtimeSeconds": 518097,
+      "avatarKey": "Z_S_",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "fangguorui",
+      "level": 138,
+      "playtimeSeconds": 499053,
+      "avatarKey": "ca93f6fc40488f1877cda94a830b54e9f6f54ab58a5453bad5c947726dd1f473",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "YeeEag179",
+      "level": 135,
+      "playtimeSeconds": 487215,
+      "avatarKey": "YeeEag179",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "LaoGanMasauce",
+      "level": 131,
+      "playtimeSeconds": 473368,
+      "avatarKey": "LaoGanMasauce",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "yyc79",
+      "level": 131,
+      "playtimeSeconds": 472437,
+      "avatarKey": "yyc79",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "matl114",
+      "level": 130,
+      "playtimeSeconds": 470363,
+      "avatarKey": "matl114",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "goebbels",
+      "level": 129,
+      "playtimeSeconds": 465178,
+      "avatarKey": "goebbels",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "jssj",
+      "level": 127,
+      "playtimeSeconds": 459891,
+      "avatarKey": "jssj",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "mao2009",
+      "level": 125,
+      "playtimeSeconds": 450577,
+      "avatarKey": "mao2009",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Bu_Zhong",
+      "level": 124,
+      "playtimeSeconds": 447280,
+      "avatarKey": "Bu_Zhong",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "AWM338LapMag",
+      "level": 123,
+      "playtimeSeconds": 444679,
+      "avatarKey": "AWM338LapMag",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Bob",
+      "level": 121,
+      "playtimeSeconds": 435990,
+      "avatarKey": "Bob",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "yixin",
+      "level": 120,
+      "playtimeSeconds": 433695,
+      "avatarKey": "yixin",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Jason_LKJ",
+      "level": 119,
+      "playtimeSeconds": 430739,
+      "avatarKey": "Jason_LKJ",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "abcd_F1",
+      "level": 118,
+      "playtimeSeconds": 426390,
+      "avatarKey": "abcd_F1",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "314xjll",
+      "level": 117,
+      "playtimeSeconds": 422117,
+      "avatarKey": "314xjll",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "tax",
+      "level": 110,
+      "playtimeSeconds": 396672,
+      "avatarKey": "tax",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "yezi",
+      "level": 107,
+      "playtimeSeconds": 387892,
+      "avatarKey": "yezi",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "aasytaa",
+      "level": 107,
+      "playtimeSeconds": 386704,
+      "avatarKey": "aasytaa",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Locxim",
+      "level": 102,
+      "playtimeSeconds": 368858,
+      "avatarKey": "Locxim",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "ldy",
+      "level": 99,
+      "playtimeSeconds": 358234,
+      "avatarKey": "ldy",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "LingYuXu2",
+      "level": 98,
+      "playtimeSeconds": 353793,
+      "avatarKey": "LingYuXu2",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "insstalller1234",
+      "level": 93,
+      "playtimeSeconds": 335418,
+      "avatarKey": "217477d1fb281d5d4e522d0623eaad976f6fcf87f79b5deac1e4a387cd6c0d5f",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "winner",
+      "level": 91,
+      "playtimeSeconds": 330703,
+      "avatarKey": "winner",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "lcf666",
+      "level": 91,
+      "playtimeSeconds": 330354,
+      "avatarKey": "lcf666",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Baka_Cirno",
+      "level": 90,
+      "playtimeSeconds": 325505,
+      "avatarKey": "Baka_Cirno",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "hks",
+      "level": 88,
+      "playtimeSeconds": 317673,
+      "avatarKey": "hks",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zhao123",
+      "level": 87,
+      "playtimeSeconds": 313311,
+      "avatarKey": "zhao123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "jacktwjq",
+      "level": 85,
+      "playtimeSeconds": 308932,
+      "avatarKey": "jacktwjq",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "LJX",
+      "level": 84,
+      "playtimeSeconds": 303626,
+      "avatarKey": "LJX",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "22336",
+      "level": 83,
+      "playtimeSeconds": 300244,
+      "avatarKey": "22336",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "HeartOfAfrica",
+      "level": 83,
+      "playtimeSeconds": 299164,
+      "avatarKey": "HeartOfAfrica",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "07ovo07",
+      "level": 81,
+      "playtimeSeconds": 295101,
+      "avatarKey": "07ovo07",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "starmiku",
+      "level": 78,
+      "playtimeSeconds": 283108,
+      "avatarKey": "starmiku",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "WuNie_Yxian",
+      "level": 77,
+      "playtimeSeconds": 279576,
+      "avatarKey": "WuNie_Yxian",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "LZN",
+      "level": 75,
+      "playtimeSeconds": 271493,
+      "avatarKey": "LZN",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "AWL_GJ",
+      "level": 73,
+      "playtimeSeconds": 264563,
+      "avatarKey": "AWL_GJ",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "guaji",
+      "level": 72,
+      "playtimeSeconds": 262589,
+      "avatarKey": "guaji",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "mojing666",
+      "level": 71,
+      "playtimeSeconds": 256166,
+      "avatarKey": "fa8f0823691ce10db55a128605b532f348524941ab367b5cc59537d76223fbeb",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "cxy",
+      "level": 69,
+      "playtimeSeconds": 251063,
+      "avatarKey": "cxy",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "xzDuck",
+      "level": 62,
+      "playtimeSeconds": 225595,
+      "avatarKey": "xzDuck",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Lonely_ThreeLai",
+      "level": 62,
+      "playtimeSeconds": 223770,
+      "avatarKey": "Lonely_ThreeLai",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "666",
+      "level": 61,
+      "playtimeSeconds": 221845,
+      "avatarKey": "666",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zhifubao",
+      "level": 60,
+      "playtimeSeconds": 216531,
+      "avatarKey": "607adff9afdfd779d99f4dfd348d2c8d2d28abd9663b75e1f6616e2c79bbb3eb",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "CrazyboyAWA",
+      "level": 58,
+      "playtimeSeconds": 211993,
+      "avatarKey": "CrazyboyAWA",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Sel_yuna",
+      "level": 57,
+      "playtimeSeconds": 206818,
+      "avatarKey": "Sel_yuna",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "jing123",
+      "level": 55,
+      "playtimeSeconds": 201037,
+      "avatarKey": "jing123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Sunis_Reika",
+      "level": 55,
+      "playtimeSeconds": 198202,
+      "avatarKey": "Sunis_Reika",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "lingchen",
+      "level": 54,
+      "playtimeSeconds": 196246,
+      "avatarKey": "lingchen",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zz00",
+      "level": 53,
+      "playtimeSeconds": 193820,
+      "avatarKey": "zz00",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "LUYAO",
+      "level": 52,
+      "playtimeSeconds": 189941,
+      "avatarKey": "LUYAO",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "chahehe5418",
+      "level": 52,
+      "playtimeSeconds": 188021,
+      "avatarKey": "chahehe5418",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "wangkaikai111",
+      "level": 51,
+      "playtimeSeconds": 185865,
+      "avatarKey": "wangkaikai111",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "liao123",
+      "level": 51,
+      "playtimeSeconds": 185682,
+      "avatarKey": "liao123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Root_",
+      "level": 51,
+      "playtimeSeconds": 184260,
+      "avatarKey": "Root_",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zzj314",
+      "level": 51,
+      "playtimeSeconds": 183766,
+      "avatarKey": "zzj314",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "haoyangde",
+      "level": 50,
+      "playtimeSeconds": 181551,
+      "avatarKey": "haoyangde",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "yumo",
+      "level": 49,
+      "playtimeSeconds": 179215,
+      "avatarKey": "c823bceddc2ad07ccbe585ac68a06d8834086869f261d3becb08884633a51f53",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "Cyangg",
+      "level": 49,
+      "playtimeSeconds": 178616,
+      "avatarKey": "Cyangg",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Rikkkeee",
+      "level": 48,
+      "playtimeSeconds": 173532,
+      "avatarKey": "Rikkkeee",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "rpCmaerG",
+      "level": 47,
+      "playtimeSeconds": 171368,
+      "avatarKey": "rpCmaerG",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Eason202427",
+      "level": 45,
+      "playtimeSeconds": 165520,
+      "avatarKey": "Eason202427",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "desandiguo",
+      "level": 45,
+      "playtimeSeconds": 164869,
+      "avatarKey": "desandiguo",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "gzw",
+      "level": 45,
+      "playtimeSeconds": 162968,
+      "avatarKey": "gzw",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "TearOfTheOcean",
+      "level": 44,
+      "playtimeSeconds": 159642,
+      "avatarKey": "TearOfTheOcean",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "False",
+      "level": 43,
+      "playtimeSeconds": 157575,
+      "avatarKey": "False",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zeo",
+      "level": 42,
+      "playtimeSeconds": 154135,
+      "avatarKey": "zeo",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "WW_HIM0910",
+      "level": 40,
+      "playtimeSeconds": 145930,
+      "avatarKey": "WW_HIM0910",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "hdy",
+      "level": 38,
+      "playtimeSeconds": 139988,
+      "avatarKey": "hdy",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Tianking07",
+      "level": 38,
+      "playtimeSeconds": 139050,
+      "avatarKey": "Tianking07",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "guo",
+      "level": 38,
+      "playtimeSeconds": 138381,
+      "avatarKey": "guo",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Linlix",
+      "level": 37,
+      "playtimeSeconds": 136399,
+      "avatarKey": "Linlix",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "LI123",
+      "level": 37,
+      "playtimeSeconds": 135678,
+      "avatarKey": "LI123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "sun",
+      "level": 37,
+      "playtimeSeconds": 135191,
+      "avatarKey": "39c88e18ebc1a9da89e148823a8ebbf01e1fc6a9df6534425a2bda3dccf325cf",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "wdsj",
+      "level": 37,
+      "playtimeSeconds": 133211,
+      "avatarKey": "wdsj",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "isBeiLiudu",
+      "level": 34,
+      "playtimeSeconds": 125397,
+      "avatarKey": "68cba595a57d795d3d0338d9f924d0bb8f523904b6d68a38401835389c3e0122",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "PEP",
+      "level": 34,
+      "playtimeSeconds": 123581,
+      "avatarKey": "PEP",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "gzwzh",
+      "level": 33,
+      "playtimeSeconds": 122159,
+      "avatarKey": "gzwzh",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "yonex",
+      "level": 31,
+      "playtimeSeconds": 115071,
+      "avatarKey": "yonex",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "you",
+      "level": 31,
+      "playtimeSeconds": 114888,
+      "avatarKey": "you",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "yyc68",
+      "level": 31,
+      "playtimeSeconds": 112832,
+      "avatarKey": "yyc68",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "6723",
+      "level": 30,
+      "playtimeSeconds": 111038,
+      "avatarKey": "6723",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "gzwxh",
+      "level": 30,
+      "playtimeSeconds": 110421,
+      "avatarKey": "gzwxh",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zhangjiouy",
+      "level": 27,
+      "playtimeSeconds": 97298,
+      "avatarKey": "zhangjiouy",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "shuabi",
+      "level": 26,
+      "playtimeSeconds": 97160,
+      "avatarKey": "shuabi",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "1999999",
+      "level": 26,
+      "playtimeSeconds": 96623,
+      "avatarKey": "1999999",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "water000flower",
+      "level": 26,
+      "playtimeSeconds": 94621,
+      "avatarKey": "1c62c455a54538148f250f69535ee6be61de07c021f91801d7827c7ce0c28ca7",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "Grumm",
+      "level": 25,
+      "playtimeSeconds": 93337,
+      "avatarKey": "Grumm",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "lemon",
+      "level": 25,
+      "playtimeSeconds": 92615,
+      "avatarKey": "lemon",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "MCqa2580",
+      "level": 25,
+      "playtimeSeconds": 92596,
+      "avatarKey": "MCqa2580",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Qingfeizhe",
+      "level": 25,
+      "playtimeSeconds": 91531,
+      "avatarKey": "Qingfeizhe",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zdjj",
+      "level": 25,
+      "playtimeSeconds": 90718,
+      "avatarKey": "zdjj",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Orchid_shell",
+      "level": 24,
+      "playtimeSeconds": 89561,
+      "avatarKey": "Orchid_shell",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "SNK",
+      "level": 24,
+      "playtimeSeconds": 89302,
+      "avatarKey": "SNK",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "yy233",
+      "level": 24,
+      "playtimeSeconds": 87737,
+      "avatarKey": "yy233",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "mozso",
+      "level": 22,
+      "playtimeSeconds": 79294,
+      "avatarKey": "mozso",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "LingYuXu3",
+      "level": 20,
+      "playtimeSeconds": 74349,
+      "avatarKey": "LingYuXu3",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "DFSFSS",
+      "level": 20,
+      "playtimeSeconds": 73155,
+      "avatarKey": "DFSFSS",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "lcf924",
+      "level": 19,
+      "playtimeSeconds": 71781,
+      "avatarKey": "lcf924",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "mo123",
+      "level": 19,
+      "playtimeSeconds": 71753,
+      "avatarKey": "mo123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Crieem",
+      "level": 19,
+      "playtimeSeconds": 70399,
+      "avatarKey": "Crieem",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Kate",
+      "level": 19,
+      "playtimeSeconds": 69356,
+      "avatarKey": "Kate",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "genggu",
+      "level": 18,
+      "playtimeSeconds": 66079,
+      "avatarKey": "genggu",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "kjq2012",
+      "level": 18,
+      "playtimeSeconds": 65226,
+      "avatarKey": "kjq2012",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "gty",
+      "level": 18,
+      "playtimeSeconds": 65175,
+      "avatarKey": "gty",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "niganma",
+      "level": 17,
+      "playtimeSeconds": 63733,
+      "avatarKey": "niganma",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "hao123",
+      "level": 17,
+      "playtimeSeconds": 62012,
+      "avatarKey": "hao123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "_xiaoqin_",
+      "level": 17,
+      "playtimeSeconds": 61970,
+      "avatarKey": "_xiaoqin_",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zkwtsl",
+      "level": 17,
+      "playtimeSeconds": 61949,
+      "avatarKey": "zkwtsl",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "cross",
+      "level": 16,
+      "playtimeSeconds": 61184,
+      "avatarKey": "cross",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "mouse3011",
+      "level": 16,
+      "playtimeSeconds": 60620,
+      "avatarKey": "mouse3011",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "cookieka",
+      "level": 16,
+      "playtimeSeconds": 60104,
+      "avatarKey": "cookieka",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "cafluse",
+      "level": 16,
+      "playtimeSeconds": 59342,
+      "avatarKey": "cafluse",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "NacreousArt8910",
+      "level": 16,
+      "playtimeSeconds": 59128,
+      "avatarKey": "NacreousArt8910",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "yang",
+      "level": 15,
+      "playtimeSeconds": 56582,
+      "avatarKey": "yang",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "LuhuLuyLupsi",
+      "level": 15,
+      "playtimeSeconds": 56073,
+      "avatarKey": "LuhuLuyLupsi",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "112233",
+      "level": 15,
+      "playtimeSeconds": 55571,
+      "avatarKey": "112233",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "dhvfh4456",
+      "level": 15,
+      "playtimeSeconds": 54707,
+      "avatarKey": "dhvfh4456",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "LingYuXu4",
+      "level": 15,
+      "playtimeSeconds": 54483,
+      "avatarKey": "LingYuXu4",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "wu2",
+      "level": 14,
+      "playtimeSeconds": 53703,
+      "avatarKey": "wu2",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "wanjixi",
+      "level": 14,
+      "playtimeSeconds": 51880,
+      "avatarKey": "wanjixi",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "lixiaomingxh",
+      "level": 14,
+      "playtimeSeconds": 50728,
+      "avatarKey": "lixiaomingxh",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Carlosss",
+      "level": 13,
+      "playtimeSeconds": 50132,
+      "avatarKey": "Carlosss",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Xx_dabian_xX",
+      "level": 13,
+      "playtimeSeconds": 50018,
+      "avatarKey": "Xx_dabian_xX",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Air",
+      "level": 13,
+      "playtimeSeconds": 49429,
+      "avatarKey": "5d872f0e8fb5371e0e86c02d8f87bed26908c60b6410a4a48ccd18956ea6b447",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "Shabi7j8",
+      "level": 13,
+      "playtimeSeconds": 48755,
+      "avatarKey": "Shabi7j8",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "black_2011",
+      "level": 13,
+      "playtimeSeconds": 48098,
+      "avatarKey": "446397fcac66b6cced439074e3b8c336269ec048f73ad4ba08dd17f8e334af96",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "Xi_ao",
+      "level": 13,
+      "playtimeSeconds": 48017,
+      "avatarKey": "Xi_ao",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "w_7",
+      "level": 13,
+      "playtimeSeconds": 47931,
+      "avatarKey": "w_7",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "kelebubanfan",
+      "level": 12,
+      "playtimeSeconds": 44969,
+      "avatarKey": "kelebubanfan",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "BTSO",
+      "level": 12,
+      "playtimeSeconds": 44772,
+      "avatarKey": "BTSO",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "AHan",
+      "level": 12,
+      "playtimeSeconds": 44309,
+      "avatarKey": "AHan",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "cla",
+      "level": 12,
+      "playtimeSeconds": 43533,
+      "avatarKey": "cla",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "1233456",
+      "level": 11,
+      "playtimeSeconds": 42428,
+      "avatarKey": "1233456",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "shi_zhen_wei",
+      "level": 11,
+      "playtimeSeconds": 42205,
+      "avatarKey": "shi_zhen_wei",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Somebody",
+      "level": 11,
+      "playtimeSeconds": 42188,
+      "avatarKey": "435b1378117ea1d9cbeb41bc525d1f426284374f0bf7e347dc9456de94823067",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "Zed_CC",
+      "level": 11,
+      "playtimeSeconds": 40954,
+      "avatarKey": "Zed_CC",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "HYO",
+      "level": 11,
+      "playtimeSeconds": 40662,
+      "avatarKey": "HYO",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "LunaEclipse392",
+      "level": 11,
+      "playtimeSeconds": 40558,
+      "avatarKey": "LunaEclipse392",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Augenstern",
+      "level": 11,
+      "playtimeSeconds": 40479,
+      "avatarKey": "Augenstern",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Takuya_Dongji",
+      "level": 11,
+      "playtimeSeconds": 39759,
+      "avatarKey": "Takuya_Dongji",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "secretswan",
+      "level": 11,
+      "playtimeSeconds": 39660,
+      "avatarKey": "secretswan",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "steve",
+      "level": 10,
+      "playtimeSeconds": 39592,
+      "avatarKey": "60a5bd016b3c9a1b9272e4929e30827a67be4ebb219017adbbc4a4d22ebd5b1",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "chpvp",
+      "level": 10,
+      "playtimeSeconds": 39566,
+      "avatarKey": "chpvp",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "AWL_WL",
+      "level": 10,
+      "playtimeSeconds": 39136,
+      "avatarKey": "AWL_WL",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "JB0610WDFJHVJ",
+      "level": 10,
+      "playtimeSeconds": 38647,
+      "avatarKey": "JB0610WDFJHVJ",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "544",
+      "level": 10,
+      "playtimeSeconds": 37029,
+      "avatarKey": "544",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "le123",
+      "level": 9,
+      "playtimeSeconds": 35595,
+      "avatarKey": "le123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "EASYQI",
+      "level": 9,
+      "playtimeSeconds": 33892,
+      "avatarKey": "EASYQI",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Xiao_Yin_520",
+      "level": 9,
+      "playtimeSeconds": 33671,
+      "avatarKey": "Xiao_Yin_520",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "chip_cheng",
+      "level": 9,
+      "playtimeSeconds": 33592,
+      "avatarKey": "chip_cheng",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "yuanshen114514",
+      "level": 9,
+      "playtimeSeconds": 33360,
+      "avatarKey": "yuanshen114514",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "AWL_DL",
+      "level": 9,
+      "playtimeSeconds": 33340,
+      "avatarKey": "AWL_DL",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "genggui",
+      "level": 9,
+      "playtimeSeconds": 33330,
+      "avatarKey": "genggui",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "apoxciooo",
+      "level": 9,
+      "playtimeSeconds": 32869,
+      "avatarKey": "apoxciooo",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "M_outdoors",
+      "level": 9,
+      "playtimeSeconds": 32770,
+      "avatarKey": "M_outdoors",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "AWL_Hx",
+      "level": 9,
+      "playtimeSeconds": 32711,
+      "avatarKey": "AWL_Hx",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "YuanQiao",
+      "level": 8,
+      "playtimeSeconds": 32181,
+      "avatarKey": "d860b42fa018921ee17ef4c413970ea42d76258046ebe31592c5cab85600e196",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "HolaMarch",
+      "level": 8,
+      "playtimeSeconds": 31557,
+      "avatarKey": "HolaMarch",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "fangguoming",
+      "level": 8,
+      "playtimeSeconds": 30671,
+      "avatarKey": "ca93f6fc40488f1877cda94a830b54e9f6f54ab58a5453bad5c947726dd1f473",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "shou_ge_zhe",
+      "level": 8,
+      "playtimeSeconds": 29578,
+      "avatarKey": "shou_ge_zhe",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "plcpcc",
+      "level": 8,
+      "playtimeSeconds": 29258,
+      "avatarKey": "plcpcc",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "bbsac",
+      "level": 8,
+      "playtimeSeconds": 28936,
+      "avatarKey": "bbsac",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "him",
+      "level": 7,
+      "playtimeSeconds": 28572,
+      "avatarKey": "9e903f6e4f49d63c3bc3b8b40732427dbd34ce6ef6b7e24bba2cae4ab02dd2a2",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "giao_MC",
+      "level": 7,
+      "playtimeSeconds": 27985,
+      "avatarKey": "giao_MC",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "orc",
+      "level": 7,
+      "playtimeSeconds": 27949,
+      "avatarKey": "orc",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "wvh7348",
+      "level": 7,
+      "playtimeSeconds": 27945,
+      "avatarKey": "wvh7348",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Cen_yong_qi",
+      "level": 7,
+      "playtimeSeconds": 27930,
+      "avatarKey": "Cen_yong_qi",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "ClsC_DnL",
+      "level": 7,
+      "playtimeSeconds": 26794,
+      "avatarKey": "ClsC_DnL",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "M61",
+      "level": 7,
+      "playtimeSeconds": 26751,
+      "avatarKey": "M61",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Miecraft202491",
+      "level": 7,
+      "playtimeSeconds": 26207,
+      "avatarKey": "Miecraft202491",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "jdhfhuih",
+      "level": 7,
+      "playtimeSeconds": 26109,
+      "avatarKey": "jdhfhuih",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Lum1n0u2_",
+      "level": 7,
+      "playtimeSeconds": 25690,
+      "avatarKey": "Lum1n0u2_",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "jiiiix",
+      "level": 7,
+      "playtimeSeconds": 25594,
+      "avatarKey": "jiiiix",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "sab",
+      "level": 7,
+      "playtimeSeconds": 25404,
+      "avatarKey": "sab",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "DarkEcho_",
+      "level": 7,
+      "playtimeSeconds": 25260,
+      "avatarKey": "d2ca0a18c20851f5369be1ca9151de08f466b9137967415af2ca7a385836a1ea",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "Long_lei",
+      "level": 7,
+      "playtimeSeconds": 25229,
+      "avatarKey": "Long_lei",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "secret_swan",
+      "level": 6,
+      "playtimeSeconds": 25011,
+      "avatarKey": "secret_swan",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "hhhhhhhdtcyvy",
+      "level": 6,
+      "playtimeSeconds": 24166,
+      "avatarKey": "hhhhhhhdtcyvy",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "wang_bo",
+      "level": 6,
+      "playtimeSeconds": 24138,
+      "avatarKey": "wang_bo",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "wan",
+      "level": 6,
+      "playtimeSeconds": 23973,
+      "avatarKey": "wan",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "LXC",
+      "level": 6,
+      "playtimeSeconds": 23847,
+      "avatarKey": "LXC",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "later1234567890",
+      "level": 6,
+      "playtimeSeconds": 22761,
+      "avatarKey": "later1234567890",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "kkkjjjyyy",
+      "level": 6,
+      "playtimeSeconds": 22255,
+      "avatarKey": "kkkjjjyyy",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "deixun",
+      "level": 6,
+      "playtimeSeconds": 21976,
+      "avatarKey": "deixun",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "kkkk",
+      "level": 6,
+      "playtimeSeconds": 21937,
+      "avatarKey": "kkkk",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "yinmingyi",
+      "level": 6,
+      "playtimeSeconds": 21875,
+      "avatarKey": "yinmingyi",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Nelljay",
+      "level": 6,
+      "playtimeSeconds": 21652,
+      "avatarKey": "Nelljay",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "DAITU",
+      "level": 5,
+      "playtimeSeconds": 21276,
+      "avatarKey": "DAITU",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zhuzi",
+      "level": 5,
+      "playtimeSeconds": 21110,
+      "avatarKey": "zhuzi",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "top1",
+      "level": 5,
+      "playtimeSeconds": 20987,
+      "avatarKey": "top1",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "sv777",
+      "level": 5,
+      "playtimeSeconds": 20744,
+      "avatarKey": "sv777",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "GUO12345",
+      "level": 5,
+      "playtimeSeconds": 19791,
+      "avatarKey": "GUO12345",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Zfei",
+      "level": 5,
+      "playtimeSeconds": 19728,
+      "avatarKey": "25493d430219c254b0c3599134f18bc06c37d71d95d294c65dda1dc1def0363f",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "xjll314",
+      "level": 5,
+      "playtimeSeconds": 19494,
+      "avatarKey": "xjll314",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "AAA",
+      "level": 5,
+      "playtimeSeconds": 19110,
+      "avatarKey": "AAA",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "xiaozuan520",
+      "level": 5,
+      "playtimeSeconds": 18899,
+      "avatarKey": "xiaozuan520",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "The_TS_Compiler",
+      "level": 5,
+      "playtimeSeconds": 18720,
+      "avatarKey": "8fa065f04290ecf431f9aa900ab6ea17bc354f70a596f1826bb23592f87ddba7",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "UWG",
+      "level": 5,
+      "playtimeSeconds": 18601,
+      "avatarKey": "UWG",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "APANG233",
+      "level": 5,
+      "playtimeSeconds": 18361,
+      "avatarKey": "APANG233",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "kiki",
+      "level": 5,
+      "playtimeSeconds": 18223,
+      "avatarKey": "435b1378117ea1d9cbeb41bc525d1f426284374f0bf7e347dc9456de94823067",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "Mr_Hur",
+      "level": 5,
+      "playtimeSeconds": 18139,
+      "avatarKey": "Mr_Hur",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Fran2",
+      "level": 4,
+      "playtimeSeconds": 17819,
+      "avatarKey": "1a4af718455d4aab528e7a61f86fa25e6a369d1768dcb13f7df319a713eb810b",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "black_1116",
+      "level": 4,
+      "playtimeSeconds": 17285,
+      "avatarKey": "black_1116",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "master_akachi",
+      "level": 4,
+      "playtimeSeconds": 17087,
+      "avatarKey": "master_akachi",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Dragonguest2301",
+      "level": 4,
+      "playtimeSeconds": 16953,
+      "avatarKey": "Dragonguest2301",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zeldlink",
+      "level": 4,
+      "playtimeSeconds": 16523,
+      "avatarKey": "6c160fbd16adbc4bff2409e70180d911002aebcfa811eb6ec3d1040761aea6dd",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "MC_ZhenTian",
+      "level": 4,
+      "playtimeSeconds": 16506,
+      "avatarKey": "MC_ZhenTian",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "ned",
+      "level": 4,
+      "playtimeSeconds": 16162,
+      "avatarKey": "ned",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "grape",
+      "level": 4,
+      "playtimeSeconds": 15718,
+      "avatarKey": "grape",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "AnlcySky",
+      "level": 4,
+      "playtimeSeconds": 15503,
+      "avatarKey": "AnlcySky",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zdzd",
+      "level": 4,
+      "playtimeSeconds": 15491,
+      "avatarKey": "zdzd",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "loverhan5",
+      "level": 3,
+      "playtimeSeconds": 14252,
+      "avatarKey": "51ffe6e3a223a306bafe33d5c8f7981f9bfd2f246996d3d9acbc729350588350",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "ahsduw",
+      "level": 3,
+      "playtimeSeconds": 13845,
+      "avatarKey": "ahsduw",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "1111111111",
+      "level": 3,
+      "playtimeSeconds": 13702,
+      "avatarKey": "1111111111",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "2222222222",
+      "level": 3,
+      "playtimeSeconds": 13375,
+      "avatarKey": "2222222222",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "lele99999999",
+      "level": 3,
+      "playtimeSeconds": 13359,
+      "avatarKey": "lele99999999",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "stevee",
+      "level": 3,
+      "playtimeSeconds": 13214,
+      "avatarKey": "stevee",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "3333333333",
+      "level": 3,
+      "playtimeSeconds": 13078,
+      "avatarKey": "3333333333",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "nbnb",
+      "level": 3,
+      "playtimeSeconds": 12875,
+      "avatarKey": "nbnb",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "xiaoA0v0",
+      "level": 3,
+      "playtimeSeconds": 12644,
+      "avatarKey": "xiaoA0v0",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "CAIYUAN",
+      "level": 3,
+      "playtimeSeconds": 12449,
+      "avatarKey": "CAIYUAN",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Kid_Wack",
+      "level": 3,
+      "playtimeSeconds": 12301,
+      "avatarKey": "ba9e75e69ff7867e0c2e22b8a47fb9a779dc5a970c3a222d17a1a07c689aab1f",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "QingHuaCiSJ",
+      "level": 3,
+      "playtimeSeconds": 12257,
+      "avatarKey": "QingHuaCiSJ",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Verapamius_Zeta",
+      "level": 3,
+      "playtimeSeconds": 11778,
+      "avatarKey": "Verapamius_Zeta",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "li2012China",
+      "level": 3,
+      "playtimeSeconds": 11648,
+      "avatarKey": "li2012China",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "mc_js",
+      "level": 3,
+      "playtimeSeconds": 11387,
+      "avatarKey": "mc_js",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "C__X__K__",
+      "level": 3,
+      "playtimeSeconds": 11129,
+      "avatarKey": "8fb95dabbc05315d6caa12a6caa50f62011d94f538c5f3dff2e842f15a763eac",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "_Cubesugar_",
+      "level": 3,
+      "playtimeSeconds": 11085,
+      "avatarKey": "_Cubesugar_",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "GUW",
+      "level": 3,
+      "playtimeSeconds": 11034,
+      "avatarKey": "7cb3ba52ddd5cc82c0b050c3f920f87da36add80165846f479079663805433db",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "NeutronStar69",
+      "level": 2,
+      "playtimeSeconds": 10676,
+      "avatarKey": "NeutronStar69",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "xiao_la_kun",
+      "level": 2,
+      "playtimeSeconds": 10608,
+      "avatarKey": "73b4eca65120fe43ad45b028ffa27888a684287b98fc3f7ca9fc5d0dbcc886ae",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "lixiaomingxxh",
+      "level": 2,
+      "playtimeSeconds": 10418,
+      "avatarKey": "lixiaomingxxh",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "son",
+      "level": 2,
+      "playtimeSeconds": 10350,
+      "avatarKey": "son",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "555555",
+      "level": 2,
+      "playtimeSeconds": 10180,
+      "avatarKey": "555555",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "chen123456",
+      "level": 2,
+      "playtimeSeconds": 9978,
+      "avatarKey": "chen123456",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "weishutao",
+      "level": 2,
+      "playtimeSeconds": 9955,
+      "avatarKey": "weishutao",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "xzx",
+      "level": 2,
+      "playtimeSeconds": 9955,
+      "avatarKey": "xzx",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "windows10",
+      "level": 2,
+      "playtimeSeconds": 9953,
+      "avatarKey": "windows10",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "lhr",
+      "level": 2,
+      "playtimeSeconds": 9794,
+      "avatarKey": "lhr",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Super_Mushroom_",
+      "level": 2,
+      "playtimeSeconds": 9770,
+      "avatarKey": "Super_Mushroom_",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "catcatah",
+      "level": 2,
+      "playtimeSeconds": 9722,
+      "avatarKey": "catcatah",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Luoxue_meow",
+      "level": 2,
+      "playtimeSeconds": 9515,
+      "avatarKey": "Luoxue_meow",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "QAQ",
+      "level": 2,
+      "playtimeSeconds": 9486,
+      "avatarKey": "QAQ",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "like_JUN",
+      "level": 2,
+      "playtimeSeconds": 9304,
+      "avatarKey": "like_JUN",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "cbycby",
+      "level": 2,
+      "playtimeSeconds": 9237,
+      "avatarKey": "cbycby",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "YYZ",
+      "level": 2,
+      "playtimeSeconds": 9188,
+      "avatarKey": "YYZ",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "qiu853",
+      "level": 2,
+      "playtimeSeconds": 8941,
+      "avatarKey": "qiu853",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "www",
+      "level": 2,
+      "playtimeSeconds": 8937,
+      "avatarKey": "eabd4efe80e8acf3024e303d5f16b853fe6f12d39aaf7eed79d87475788d0cd3",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "asasssassa",
+      "level": 2,
+      "playtimeSeconds": 8925,
+      "avatarKey": "asasssassa",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Evbo_",
+      "level": 2,
+      "playtimeSeconds": 8844,
+      "avatarKey": "Evbo_",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "vr7989t7wf",
+      "level": 2,
+      "playtimeSeconds": 8808,
+      "avatarKey": "vr7989t7wf",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "jhhghyjki",
+      "level": 2,
+      "playtimeSeconds": 8754,
+      "avatarKey": "jhhghyjki",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Craftingtable",
+      "level": 2,
+      "playtimeSeconds": 8747,
+      "avatarKey": "Craftingtable",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Pengruimk666666",
+      "level": 2,
+      "playtimeSeconds": 8747,
+      "avatarKey": "251aff19ec99b120ba5ec1d757ddb553705c2107a5c5fbe27137404e54218dfe",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "LUYAOdf",
+      "level": 2,
+      "playtimeSeconds": 8745,
+      "avatarKey": "LUYAOdf",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "slh",
+      "level": 2,
+      "playtimeSeconds": 8672,
+      "avatarKey": "slh",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "EdEn070808",
+      "level": 2,
+      "playtimeSeconds": 8654,
+      "avatarKey": "EdEn070808",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "CSTG001",
+      "level": 2,
+      "playtimeSeconds": 8612,
+      "avatarKey": "CSTG001",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "test",
+      "level": 2,
+      "playtimeSeconds": 8560,
+      "avatarKey": "test",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "neigei114",
+      "level": 2,
+      "playtimeSeconds": 8473,
+      "avatarKey": "neigei114",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "jinglang_258",
+      "level": 2,
+      "playtimeSeconds": 8441,
+      "avatarKey": "jinglang_258",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "cralos",
+      "level": 2,
+      "playtimeSeconds": 8323,
+      "avatarKey": "cralos",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "starkirby",
+      "level": 2,
+      "playtimeSeconds": 8311,
+      "avatarKey": "starkirby",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "SuperBoyAwA",
+      "level": 2,
+      "playtimeSeconds": 8181,
+      "avatarKey": "SuperBoyAwA",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "LaoGanMasauce91",
+      "level": 2,
+      "playtimeSeconds": 8101,
+      "avatarKey": "LaoGanMasauce91",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "wjx",
+      "level": 2,
+      "playtimeSeconds": 8096,
+      "avatarKey": "wjx",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "541666",
+      "level": 2,
+      "playtimeSeconds": 7961,
+      "avatarKey": "541666",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "yue123",
+      "level": 2,
+      "playtimeSeconds": 7941,
+      "avatarKey": "yue123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "WSR",
+      "level": 2,
+      "playtimeSeconds": 7725,
+      "avatarKey": "WSR",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Fire_Head3172",
+      "level": 2,
+      "playtimeSeconds": 7690,
+      "avatarKey": "Fire_Head3172",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Normal",
+      "level": 2,
+      "playtimeSeconds": 7600,
+      "avatarKey": "Normal",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zhaoyue",
+      "level": 2,
+      "playtimeSeconds": 7488,
+      "avatarKey": "zhaoyue",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "fankuairen",
+      "level": 2,
+      "playtimeSeconds": 7472,
+      "avatarKey": "fankuairen",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "MClookmy",
+      "level": 2,
+      "playtimeSeconds": 7456,
+      "avatarKey": "32430511fb19c69bd87c9541aecfcc674ab46313f82b5d0476e65653473b41f",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "shfsihnfsiuf",
+      "level": 2,
+      "playtimeSeconds": 7321,
+      "avatarKey": "shfsihnfsiuf",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "ch_ZZ",
+      "level": 2,
+      "playtimeSeconds": 7312,
+      "avatarKey": "ch_ZZ",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "1939",
+      "level": 2,
+      "playtimeSeconds": 7205,
+      "avatarKey": "1939",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Adstrak",
+      "level": 1,
+      "playtimeSeconds": 7037,
+      "avatarKey": "Adstrak",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Tsukimura7",
+      "level": 1,
+      "playtimeSeconds": 6956,
+      "avatarKey": "Tsukimura7",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "ACSProgram",
+      "level": 1,
+      "playtimeSeconds": 6869,
+      "avatarKey": "ACSProgram",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Key_Guw",
+      "level": 1,
+      "playtimeSeconds": 6741,
+      "avatarKey": "Key_Guw",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "fzx",
+      "level": 1,
+      "playtimeSeconds": 6740,
+      "avatarKey": "fzx",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "YTGS_TONG",
+      "level": 1,
+      "playtimeSeconds": 6649,
+      "avatarKey": "YTGS_TONG",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "lxd_mc",
+      "level": 1,
+      "playtimeSeconds": 6513,
+      "avatarKey": "lxd_mc",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "ghost",
+      "level": 1,
+      "playtimeSeconds": 6480,
+      "avatarKey": "25658d39a05f5407a2e7c0ab88fc50031da73ab3f651850d21e491af6659ad60",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "laoda",
+      "level": 1,
+      "playtimeSeconds": 6472,
+      "avatarKey": "laoda",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "crazy",
+      "level": 1,
+      "playtimeSeconds": 6464,
+      "avatarKey": "crazy",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "qwesa",
+      "level": 1,
+      "playtimeSeconds": 6456,
+      "avatarKey": "qwesa",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "rrjuhio",
+      "level": 1,
+      "playtimeSeconds": 6450,
+      "avatarKey": "e107f4909bd2dc70098c50071bdfcaf35eb84bd2fbede83fd58ac74f5d115a61",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "1564m",
+      "level": 1,
+      "playtimeSeconds": 6255,
+      "avatarKey": "1564m",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Root141",
+      "level": 1,
+      "playtimeSeconds": 6219,
+      "avatarKey": "Root141",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "qwq_544",
+      "level": 1,
+      "playtimeSeconds": 6176,
+      "avatarKey": "qwq_544",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "MicroCloudi",
+      "level": 1,
+      "playtimeSeconds": 6146,
+      "avatarKey": "MicroCloudi",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "66ep54",
+      "level": 1,
+      "playtimeSeconds": 6077,
+      "avatarKey": "66ep54",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "wenwen",
+      "level": 1,
+      "playtimeSeconds": 6053,
+      "avatarKey": "wenwen",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "liyuanxuan",
+      "level": 1,
+      "playtimeSeconds": 6049,
+      "avatarKey": "liyuanxuan",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "WAKAMO111",
+      "level": 1,
+      "playtimeSeconds": 5945,
+      "avatarKey": "WAKAMO111",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Hatsune_Yuzuru",
+      "level": 1,
+      "playtimeSeconds": 5909,
+      "avatarKey": "c2a0d3422e61159a32ae179f9d17910c1e4d35d1197e978a99a0b47bc1f849df",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "_xingkong4754_",
+      "level": 1,
+      "playtimeSeconds": 5861,
+      "avatarKey": "_xingkong4754_",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "huolong",
+      "level": 1,
+      "playtimeSeconds": 5830,
+      "avatarKey": "huolong",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "HereTitan265349",
+      "level": 1,
+      "playtimeSeconds": 5765,
+      "avatarKey": "HereTitan265349",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "resteruesd",
+      "level": 1,
+      "playtimeSeconds": 5762,
+      "avatarKey": "resteruesd",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "qdz",
+      "level": 1,
+      "playtimeSeconds": 5725,
+      "avatarKey": "qdz",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Huang_Qizhen",
+      "level": 1,
+      "playtimeSeconds": 5676,
+      "avatarKey": "Huang_Qizhen",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "wangkon",
+      "level": 1,
+      "playtimeSeconds": 5613,
+      "avatarKey": "wangkon",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Ctsstzg",
+      "level": 1,
+      "playtimeSeconds": 5605,
+      "avatarKey": "Ctsstzg",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "THE_Potato",
+      "level": 1,
+      "playtimeSeconds": 5601,
+      "avatarKey": "THE_Potato",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "XiaoXiaoKeQing",
+      "level": 1,
+      "playtimeSeconds": 5512,
+      "avatarKey": "XiaoXiaoKeQing",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Huansent",
+      "level": 1,
+      "playtimeSeconds": 5452,
+      "avatarKey": "Huansent",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "thorn",
+      "level": 1,
+      "playtimeSeconds": 5442,
+      "avatarKey": "thorn",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "baichen1",
+      "level": 1,
+      "playtimeSeconds": 5429,
+      "avatarKey": "5d872f0e8fb5371e0e86c02d8f87bed26908c60b6410a4a48ccd18956ea6b447",
+      "avatarSource": "server-selection"
+    },
+    {
+      "name": "ilzsy",
+      "level": 1,
+      "playtimeSeconds": 5386,
+      "avatarKey": "ilzsy",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "sdse",
+      "level": 1,
+      "playtimeSeconds": 5330,
+      "avatarKey": "sdse",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Dream_canFly",
+      "level": 1,
+      "playtimeSeconds": 5291,
+      "avatarKey": "Dream_canFly",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "1357",
+      "level": 1,
+      "playtimeSeconds": 5259,
+      "avatarKey": "1357",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "WAKAMOovo",
+      "level": 1,
+      "playtimeSeconds": 5222,
+      "avatarKey": "WAKAMOovo",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "xyfszdz",
+      "level": 1,
+      "playtimeSeconds": 5099,
+      "avatarKey": "xyfszdz",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Bigsayfather",
+      "level": 1,
+      "playtimeSeconds": 5059,
+      "avatarKey": "Bigsayfather",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "XiRIFanHua",
+      "level": 1,
+      "playtimeSeconds": 5052,
+      "avatarKey": "XiRIFanHua",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "fengyuan6241",
+      "level": 1,
+      "playtimeSeconds": 5012,
+      "avatarKey": "fengyuan6241",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "i0plj",
+      "level": 1,
+      "playtimeSeconds": 4972,
+      "avatarKey": "i0plj",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "carlas",
+      "level": 1,
+      "playtimeSeconds": 4967,
+      "avatarKey": "carlas",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Wikazca",
+      "level": 1,
+      "playtimeSeconds": 4960,
+      "avatarKey": "Wikazca",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Chesterccj",
+      "level": 1,
+      "playtimeSeconds": 4942,
+      "avatarKey": "Chesterccj",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zi123",
+      "level": 1,
+      "playtimeSeconds": 4923,
+      "avatarKey": "zi123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "heiyv",
+      "level": 1,
+      "playtimeSeconds": 4868,
+      "avatarKey": "31f477eb1a7beee631c2ca64d06f8f68fa93a3386d04452ab27f43acdf1b60cb",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "jiangfan6",
+      "level": 1,
+      "playtimeSeconds": 4861,
+      "avatarKey": "jiangfan6",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Xiaoqiuuu",
+      "level": 1,
+      "playtimeSeconds": 4845,
+      "avatarKey": "Xiaoqiuuu",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "yuyang",
+      "level": 1,
+      "playtimeSeconds": 4785,
+      "avatarKey": "yuyang",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "songxuan123",
+      "level": 1,
+      "playtimeSeconds": 4780,
+      "avatarKey": "songxuan123",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "weidadezyy",
+      "level": 1,
+      "playtimeSeconds": 4777,
+      "avatarKey": "weidadezyy",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "120216",
+      "level": 1,
+      "playtimeSeconds": 4755,
+      "avatarKey": "120216",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "wwwcom",
+      "level": 1,
+      "playtimeSeconds": 4754,
+      "avatarKey": "wwwcom",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "saltful_fish",
+      "level": 1,
+      "playtimeSeconds": 4637,
+      "avatarKey": "saltful_fish",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "k3s",
+      "level": 1,
+      "playtimeSeconds": 4619,
+      "avatarKey": "k3s",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Slime",
+      "level": 1,
+      "playtimeSeconds": 4604,
+      "avatarKey": "21572894ac2100e4187b03df87cd2c15a47d606b3ad103053ec3c9bc8ab5ac7b",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "M_JS",
+      "level": 1,
+      "playtimeSeconds": 4570,
+      "avatarKey": "M_JS",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Roast_Duck_YT",
+      "level": 1,
+      "playtimeSeconds": 4501,
+      "avatarKey": "e84cc826e0792d8834e6b9ae3ad789323d03c74c259a82ae472df9fb7c72f255",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "nut",
+      "level": 1,
+      "playtimeSeconds": 4496,
+      "avatarKey": "ae654d8d3d7b2176099aea249fb469791ed83af66f06eea7dd6a26ab84e332c8",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "cbyQWQ",
+      "level": 1,
+      "playtimeSeconds": 4449,
+      "avatarKey": "cbyQWQ",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "mformc",
+      "level": 1,
+      "playtimeSeconds": 4420,
+      "avatarKey": "mformc",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Hdddmt",
+      "level": 1,
+      "playtimeSeconds": 4355,
+      "avatarKey": "Hdddmt",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "MaoLiou",
+      "level": 1,
+      "playtimeSeconds": 4330,
+      "avatarKey": "MaoLiou",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "knknkn",
+      "level": 1,
+      "playtimeSeconds": 4291,
+      "avatarKey": "knknkn",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "TZF",
+      "level": 1,
+      "playtimeSeconds": 4281,
+      "avatarKey": "b66bc80f002b10371e2fa23de6f230dd5e2f3affc2e15786f65bc9be4c6eb71a",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "kokejin114",
+      "level": 1,
+      "playtimeSeconds": 4278,
+      "avatarKey": "kokejin114",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "dwffwe",
+      "level": 1,
+      "playtimeSeconds": 4252,
+      "avatarKey": "dwffwe",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "ai_li_ke_shi",
+      "level": 1,
+      "playtimeSeconds": 4153,
+      "avatarKey": "ai_li_ke_shi",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "SuzukaLee",
+      "level": 1,
+      "playtimeSeconds": 4129,
+      "avatarKey": "f565f94b5bfcfbe493b748652f2607fc864d6019acf1920275763c8a5a47b75f",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "ymzx",
+      "level": 1,
+      "playtimeSeconds": 4084,
+      "avatarKey": "ymzx",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "yoyu11yoyu",
+      "level": 1,
+      "playtimeSeconds": 4002,
+      "avatarKey": "11947ef37f991154e46ccb7b0d96a2f55b917331c965f315ae7b2bd4747796c6",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "wdx522",
+      "level": 1,
+      "playtimeSeconds": 3874,
+      "avatarKey": "wdx522",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "WOYAOFANJIAN",
+      "level": 1,
+      "playtimeSeconds": 3806,
+      "avatarKey": "WOYAOFANJIAN",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "unknown",
+      "level": 1,
+      "playtimeSeconds": 3789,
+      "avatarKey": "unknown",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "skdkenn_sjja",
+      "level": 1,
+      "playtimeSeconds": 3783,
+      "avatarKey": "skdkenn_sjja",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "pvpdalao",
+      "level": 1,
+      "playtimeSeconds": 3765,
+      "avatarKey": "7ee1885bddcde914a942f79a124d4918887688d20509d047002b28d153a12677",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "asmallplayer",
+      "level": 1,
+      "playtimeSeconds": 3742,
+      "avatarKey": "asmallplayer",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "215726408",
+      "level": 1,
+      "playtimeSeconds": 3739,
+      "avatarKey": "215726408",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "crbss",
+      "level": 1,
+      "playtimeSeconds": 3731,
+      "avatarKey": "crbss",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Brave_mancaodong",
+      "level": 1,
+      "playtimeSeconds": 3709,
+      "avatarKey": "c59bbaf7b8b7301ad9e81d7f5551363754e1e3b3b8e6dbb0a389c71414cbbbc3",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "BuLi_CN",
+      "level": 1,
+      "playtimeSeconds": 3706,
+      "avatarKey": "2577fef2e128ad46158ff6d1fa234a72736b3c06e1a084fb7812a78c62cbc51a",
+      "avatarSource": "server-cache"
+    },
+    {
+      "name": "ZKN",
+      "level": 1,
+      "playtimeSeconds": 3692,
+      "avatarKey": "ZKN",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "zhugong",
+      "level": 1,
+      "playtimeSeconds": 3681,
+      "avatarKey": "zhugong",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "404",
+      "level": 1,
+      "playtimeSeconds": 3668,
+      "avatarKey": "404",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "sujui_cs_xiao",
+      "level": 1,
+      "playtimeSeconds": 3660,
+      "avatarKey": "sujui_cs_xiao",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "lei518",
+      "level": 1,
+      "playtimeSeconds": 3650,
+      "avatarKey": "lei518",
+      "avatarSource": "player-name"
+    },
+    {
+      "name": "Endxyu",
+      "level": 1,
+      "playtimeSeconds": 3628,
+      "avatarKey": "Endxyu",
+      "avatarSource": "player-name"
+    }
+  ]
+}
